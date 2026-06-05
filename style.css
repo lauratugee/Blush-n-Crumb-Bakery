@@ -82,3 +82,10 @@ nav{
 .product p{
     font-weight: bold;
 }
+.cafe.pic{
+    width: 90%;
+    max-width: 1000px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
