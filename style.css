@@ -69,7 +69,7 @@ nav{
     object-fit: cover;
 }
 .product-gallery{
-    display:flex;
+    display:contents;
     flex-wrap: wrap;
     justify-content: center;
     gap: 20px;
