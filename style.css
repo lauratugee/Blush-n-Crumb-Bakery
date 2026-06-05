@@ -68,3 +68,17 @@ nav{
     height: 500px;
     object-fit: cover;
 }
+.product-gallery{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+
+}
+.product{
+    text-align: center;
+}
+.product p{
+    font-weight: bold;
+}
