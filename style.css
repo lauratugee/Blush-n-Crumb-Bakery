@@ -63,3 +63,8 @@ hr{
 nav{
     text-align: center;
 }
+.hero img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
